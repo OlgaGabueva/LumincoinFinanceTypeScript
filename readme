@@ -1,0 +1,16 @@
+1. Backend
+
+1.1. Провалиться в папку backend: сd backend
+1.2. Запустить сервер npm start
+
+2. Frontend
+
+2.1. Провалиться в папку Frontend:  cd frontend
+2.2. Запустить  webpack сборку проекта, если было что-то обновлено в файлах: npm run build
+2.3. Запустить  webpack server : npm run server
+
+Проект запустится.
+
+Тестовый профиль:
+test@itlogia.ru
+12345678Qq

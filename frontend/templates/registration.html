@@ -1,0 +1,48 @@
+
+<div class="d-flex align-items-center ">
+
+<main class=" main form-signin">
+    <form class="form">
+        <img class="mb-4" src="../styles/static/images/Logo.png" alt="LuminCoin" >
+        <h1 class="h3 mb-3 fw-normal RobotoMed form-name">Создайте аккаунт</h1>
+
+        <div class="input-group has-validation mb-2">
+            <span class="input-group-text"><img src="../styles/static/images/person.png" alt="Name"></span>
+            <input type="text" class="form-control" id="name" placeholder="ФИО" required="">
+            <div class="invalid-feedback">
+                ФИО может содержать русские буквы и пробелы. Каждое новое слово начинайте с большой буквы.
+            </div>
+        </div>
+
+        <div class="input-group has-validation mb-2">
+            <span class="input-group-text"><img src="../styles/static/images/mail.png" alt="Mail"></span>
+            <input type="text" class="form-control" id="email" placeholder="Электронная почта" required="">
+            <div class="invalid-feedback">
+                Введите корректный email.
+            </div>
+        </div>
+
+        <div class="input-group has-validation mb-2">
+            <span class="input-group-text"><img src="../styles/static/images/lock.png" alt="Password"></span>
+            <input type="password" class="form-control" id="password" placeholder="Пароль" required="">
+            <div class="invalid-feedback" >
+                Пароль должен содержать не менее 8 символов, минимум 1 букву в верхнем регистре и минимум 1 цифру.
+            </div>
+        </div>
+
+        <div class="input-group has-validation mb-3">
+            <span class="input-group-text"><img src="../styles/static/images/lock.png" alt="Password"></span>
+            <input type="password" class="form-control" id="confirm_password" placeholder="Подтверждение пароля" required="">
+            <div class="invalid-feedback">
+                Пароли должны совпадать.
+            </div>
+        </div>
+
+
+        <button class="btn btn-primary w-100 py-2 RobotoMed" type="button" id="button" >Войти</button>
+        <p class="form-p mt-2 mb-3 text-body-secondary">Уже есть аккаунт? <a href="/#">Войдите в систему</a></p>
+
+    </form>
+</main>
+
+</div>

@@ -1,0 +1,51 @@
+.right_part-buttons-top {
+    margin: 40px 0;
+}
+
+
+
+.right_part-buttons-top button {
+    margin-right: 10px;
+}
+
+.table-box {
+    margin-top: 40px;
+
+}
+
+.table-styles {
+    font-size: 16px;
+    font-family: RobotoRegular,sans-serif;
+    text-align: center;
+
+}
+
+.RobotoBold th {
+    color: #052C65;
+    letter-spacing: 1.33px;
+}
+
+tbody tr td:first-child {
+    font-family: RobotoBold,sans-serif;
+
+}
+
+.table-edit-button {
+    border: none;
+    background-color: unset;
+}
+
+
+.table-delete-button {
+    border: none;
+    background-color: unset;
+}
+
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
